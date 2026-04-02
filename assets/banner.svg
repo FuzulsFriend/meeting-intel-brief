@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="100%" style="stop-color:#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#10b981"/>
+      <stop offset="100%" style="stop-color:#3b82f6"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="280" fill="url(#bg)"/>
+
+  <!-- Subtle grid lines -->
+  <g stroke="#ffffff08" stroke-width="1">
+    <line x1="0" y1="70" x2="1200" y2="70"/>
+    <line x1="0" y1="140" x2="1200" y2="140"/>
+    <line x1="0" y1="210" x2="1200" y2="210"/>
+    <line x1="300" y1="0" x2="300" y2="280"/>
+    <line x1="600" y1="0" x2="600" y2="280"/>
+    <line x1="900" y1="0" x2="900" y2="280"/>
+  </g>
+
+  <!-- Left glow -->
+  <ellipse cx="150" cy="140" rx="200" ry="120" fill="#10b98118"/>
+  <!-- Right glow -->
+  <ellipse cx="1050" cy="140" rx="200" ry="120" fill="#3b82f618"/>
+
+  <!-- Accent line top -->
+  <rect x="0" y="0" width="1200" height="3" fill="url(#accent)"/>
+
+  <!-- Icon: magnifying glass -->
+  <g transform="translate(80, 90)" filter="url(#glow)">
+    <circle cx="42" cy="42" r="32" fill="none" stroke="#10b981" stroke-width="5"/>
+    <circle cx="42" cy="42" r="20" fill="#10b98115"/>
+    <line x1="65" y1="65" x2="90" y2="90" stroke="#10b981" stroke-width="5" stroke-linecap="round"/>
+    <!-- Calendar inside -->
+    <rect x="30" y="30" width="24" height="20" rx="3" fill="none" stroke="#10b981" stroke-width="2.5"/>
+    <line x1="30" y1="37" x2="54" y2="37" stroke="#10b981" stroke-width="2"/>
+    <line x1="36" y1="27" x2="36" y2="33" stroke="#10b981" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="48" y1="27" x2="48" y2="33" stroke="#10b981" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Main title -->
+  <text x="210" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+        font-size="52" font-weight="700" letter-spacing="-1.5" fill="#e6edf3">
+    meeting-intel-brief
+  </text>
+
+  <!-- Tagline -->
+  <text x="213" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+        font-size="20" font-weight="400" fill="#7d8590" letter-spacing="0.2">
+    Research → Brief → Confident Call. One command.
+  </text>
+
+  <!-- Accent underline under title -->
+  <rect x="210" y="133" width="740" height="2" fill="url(#accent)" opacity="0.6" rx="1"/>
+
+  <!-- Feature pills -->
+  <g transform="translate(213, 195)">
+    <!-- Pill 1 -->
+    <rect x="0" y="0" width="155" height="30" rx="15" fill="#10b98120" stroke="#10b98155" stroke-width="1"/>
+    <text x="78" y="19" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#10b981">🔍 Live Research</text>
+
+    <!-- Pill 2 -->
+    <rect x="167" y="0" width="170" height="30" rx="15" fill="#8b5cf620" stroke="#8b5cf655" stroke-width="1"/>
+    <text x="252" y="19" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#8b5cf6">⚡ Parallel Agents</text>
+
+    <!-- Pill 3 -->
+    <rect x="349" y="0" width="175" height="30" rx="15" fill="#3b82f620" stroke="#3b82f655" stroke-width="1"/>
+    <text x="436" y="19" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#3b82f6">🎨 Beautiful HTML</text>
+
+    <!-- Pill 4 -->
+    <rect x="536" y="0" width="170" height="30" rx="15" fill="#f59e0b20" stroke="#f59e0b55" stroke-width="1"/>
+    <text x="621" y="19" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="12" font-weight="600" fill="#f59e0b">🤝 6 Meeting Types</text>
+  </g>
+
+  <!-- Bottom border -->
+  <rect x="0" y="277" width="1200" height="3" fill="url(#accent)" opacity="0.4"/>
+</svg>
